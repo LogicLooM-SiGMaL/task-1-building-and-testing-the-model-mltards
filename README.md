@@ -1,3 +1,10 @@
+# Important points to note
+--> Change the file location of the training and test data files to wherever it has been saved on the system
+--> If using files saved in Drive, mount it first. Else, there will be FileNotFound error
+--> Output .csv file can be accessed directly from Colab on the side tab of Files section
+--> Most importantly, v8 TPU gives results faster than GPU. So, change the runtime accordingly.
+:) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :) :)
+
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/XLs6bznL)
 # task1_round2_DD
 
